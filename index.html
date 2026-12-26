@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Feliz aniversario 9 meses</title>
+<link href="https://fonts.googleapis.com/css2?family=Mountains+of+Christmas:wght@700&family=Dancing+Script:wght@500;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{height:100dvh;overflow:hidden;background:linear-gradient(#0b1d3a,#2c5478 70%,#dbe9f5);display:flex;flex-direction:column;align-items:center;padding-top:9vh;font-family:'Dancing Script',cursive}
+.luna{position:fixed;top:4vh;left:18%;width:80px;height:80px;border-radius:50%;background:#f4f1dc55;box-shadow:0 0 40px #f4f1dc66}
+h1{font:700 clamp(2.4rem,11vw,4rem) 'Mountains of Christmas',serif;color:#fff6dd;text-shadow:0 0 14px #ffc84d;text-align:center;z-index:1}
+.arbol{font-size:3rem;z-index:1}
+#sobre{position:relative;width:min(84vw,380px);aspect-ratio:3/2;margin-top:6vh;background:#8f0d18;border:0;border-radius:10px;cursor:pointer;box-shadow:0 14px 30px #0007;animation:flota 2.5s ease-in-out infinite;z-index:1}
+#sobre i{position:absolute;inset:0;background:#c4303a;clip-path:polygon(0 0,50% 52%,100% 0,100% 100%,50% 52%,0 100%);border-radius:10px}
+#sobre b{position:absolute;inset:0;display:grid;place-items:center;font-size:4.5rem}
+@keyframes flota{50%{transform:translateY(-10px)}}
+#carta{position:fixed;inset:0;overflow-y:auto;background:#fbf6ee;padding:8vh 7vw;z-index:2;opacity:0;visibility:hidden;transform:scale(.4);transition:.7s}
+#carta.abierta{opacity:1;visibility:visible;transform:none}
+h2{color:#8f0d18;font-size:2.2rem;margin-bottom:24px}
+p{color:#20402f;font-size:1.5rem;line-height:1.7;margin-bottom:24px}
+.dibujo{text-align:center;font-size:5rem;margin:20px 0}
+.dibujo img{max-width:60%}
+.firma{font:700 2.3rem 'Mountains of Christmas',serif;color:#b8433a;text-align:center}
+#cerrar{position:fixed;top:14px;right:16px;border:0;background:#8f0d18;color:#fff;width:38px;height:38px;border-radius:50%;font-size:1.1rem}
+.cae{position:fixed;top:-40px;pointer-events:none;z-index:3;animation:cae linear forwards}
+@keyframes cae{to{transform:translateY(110vh) rotate(360deg)}}
+
+.pueblo{position:fixed;bottom:0;left:0;width:100%;height:28vh}
+.est{position:fixed;width:3px;height:3px;border-radius:50%;background:#fff;animation:brillo 2s infinite alternate}
+@keyframes brillo{to{opacity:.1}}
+.arbol{animation:flota 2s infinite}
+#sobre.abre{animation:abre .9s forwards}
+@keyframes abre{40%{transform:scale(1.08) rotate(-3deg)}70%{transform:scale(1.08) rotate(3deg)}100%{transform:scale(1.5);opacity:0}}
+#fondo{position:fixed;inset:0;pointer-events:none;opacity:.14;font-size:4rem;display:grid;grid-template-columns:repeat(4,1fr);place-items:center;overflow:hidden;filter:blur(1px)}
+#carta>:not(#fondo,#cerrar){position:relative}
+</style></head><body>
+<div class="luna"></div>
+<svg class="pueblo" viewBox="0 0 400 120" preserveAspectRatio="none"><path fill="#122a47" d="M0 120V70L40 40L80 70V120Z"/><path stroke="#eef5fc" stroke-width="6" fill="none" d="M0 70L40 40L80 70"/><rect x="30" y="80" width="14" height="14" fill="#ffd36b"/><path fill="#183556" d="M80 120V50L120 20L160 50V120Z"/><path stroke="#eef5fc" stroke-width="6" fill="none" d="M80 50L120 20L160 50"/><rect x="110" y="60" width="14" height="14" fill="#ffd36b"/><path fill="#122a47" d="M160 120V80L200 50L240 80V120Z"/><path stroke="#eef5fc" stroke-width="6" fill="none" d="M160 80L200 50L240 80"/><rect x="190" y="90" width="14" height="14" fill="#ffd36b"/><path fill="#183556" d="M240 120V58L280 28L320 58V120Z"/><path stroke="#eef5fc" stroke-width="6" fill="none" d="M240 58L280 28L320 58"/><rect x="270" y="68" width="14" height="14" fill="#ffd36b"/><path fill="#122a47" d="M320 120V72L360 42L400 72V120Z"/><path stroke="#eef5fc" stroke-width="6" fill="none" d="M320 72L360 42L400 72"/><rect x="350" y="82" width="14" height="14" fill="#ffd36b"/></svg>
+<h1>Feliz aniversario amorcito<br>9 meses 🥰</h1>
+<div class="arbol">🎄</div>
+<button id="sobre" aria-label="Abrir carta"><i></i><b>⛄</b></button>
+
+<div id="carta">
+  <div id="fondo"></div>
+  <button id="cerrar" aria-label="Cerrar">✕</button>
+  <!-- CAMBIA AQUÍ TU MENSAJE -->
+  <h2>Feliz aniversario, te amo amorcito 🥰🥰</h2>
+  <p>En estos días tan especiales quiero que sepas que el regalo más bonito que tengo eres tú. Deseo que tu Navidad se llene de cariño, alegría y recuerdos hermosos a mi lado.</p>
+  <p>¡Que pases unas fiestas preciosas!</p>
+  <p>Te amo muchísimo. Gracias por estos 9 meses llenos de risas, abrazos y cariño. El año que viene vamos a vivir momentos muy bonitos juntos, y quiero compartir cada uno contigo.</p>
+  <p>Cada momento que estoy contigo soy feliz. A tu lado el mundo se siente bonito y tranquilo, y me vuelvo un niño que sonríe por todo. Soy tu niño chiquito, el que disfruta tus abrazos, tus mimos y tu risa, y el que te quiere con todo su corazón.</p>
+  <p>Te amo por siempre ❤️</p>
+  <!-- Para poner tu imagen o sticker: <img src="foto.png"> en lugar de los emojis -->
+  <div class="dibujo"><img src="foto.jpg" alt="Nuestra foto" style="max-width:100%;width:360px;border-radius:18px;box-shadow:0 8px 20px #0004"></div>
+  <audio id="musica" src="cancion.m4a" loop></audio>
+  <div class="firma">Con amor,<br>tu niño chiquito panzón 🥰🥰💋💋</div>
+</div>
+
+<script>
+const carta=document.getElementById('carta');
+const sobre=document.getElementById('sobre');
+sobre.onclick=()=>{sobre.classList.add('abre');document.getElementById('musica').currentTime=0;document.getElementById('musica').play().catch(()=>{});setTimeout(()=>carta.classList.add('abierta'),700)};
+document.getElementById('fondo').textContent='';
+for(let i=0;i<32;i++){const d=document.createElement('span');d.textContent=['🎄','❄️','🎁','⭐'][(i+(i>>2))%4];document.getElementById('fondo').appendChild(d)}
+for(let i=0;i<50;i++){const d=document.createElement('i');d.className='est';d.style.cssText=`left:${Math.random()*100}vw;top:${Math.random()*60}vh;animation-delay:${Math.random()*2}s`;document.body.prepend(d)}
+document.getElementById('cerrar').onclick=()=>{carta.classList.remove('abierta');sobre.classList.remove('abre');document.getElementById('musica').pause()};
+const cosas=['❄️','❄️','❄️','🎁','🔔','⭐','🎄','🦌','🎅'];
+setInterval(()=>{
+  const e=document.createElement('span');
+  e.className='cae';
+  e.textContent=cosas[Math.random()*cosas.length|0];
+  e.style.left=Math.random()*100+'vw';
+  e.style.fontSize=12+Math.random()*16+'px';
+  e.style.animationDuration=5+Math.random()*5+'s';
+  document.body.appendChild(e);
+  e.onanimationend=()=>e.remove();
+},250);
+</script>
+</body></html>
